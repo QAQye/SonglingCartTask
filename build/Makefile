@@ -882,6 +882,19 @@ actionlib_msgs_generate_messages_py/fast:
 	$(MAKE) -f show_speed/CMakeFiles/actionlib_msgs_generate_messages_py.dir/build.make show_speed/CMakeFiles/actionlib_msgs_generate_messages_py.dir/build
 .PHONY : actionlib_msgs_generate_messages_py/fast
 
+#=============================================================================
+# Target rules for targets named image_node
+
+# Build rule for target.
+image_node: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 image_node
+.PHONY : image_node
+
+# fast build rule for target.
+image_node/fast:
+	$(MAKE) -f show_img/CMakeFiles/image_node.dir/build.make show_img/CMakeFiles/image_node.dir/build
+.PHONY : image_node/fast
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -950,6 +963,7 @@ help:
 	@echo "... actionlib_msgs_generate_messages_eus"
 	@echo "... actionlib_msgs_generate_messages_lisp"
 	@echo "... actionlib_msgs_generate_messages_py"
+	@echo "... image_node"
 .PHONY : help
 
 

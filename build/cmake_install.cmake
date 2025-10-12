@@ -132,6 +132,7 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
   include("/home/agilex/shiyan1/build/gtest/cmake_install.cmake")
   include("/home/agilex/shiyan1/build/show_speed/cmake_install.cmake")
+  include("/home/agilex/shiyan1/build/show_img/cmake_install.cmake")
 
 endif()
 
