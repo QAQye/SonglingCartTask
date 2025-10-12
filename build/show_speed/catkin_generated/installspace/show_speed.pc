@@ -1,0 +1,8 @@
+prefix=/home/agilex/shiyan1/install
+
+Name: show_speed
+Description: Description of show_speed
+Version: 0.0.1
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

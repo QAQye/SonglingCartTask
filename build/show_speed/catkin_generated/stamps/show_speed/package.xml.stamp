@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>show_speed</name>
+  <version>0.0.1</version>
+  <description>Speed subscriber node for Scout Mini</description>
+
+  <maintainer email="2486101990@qq.com">aly_hys</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+ 
+  <build_depend>roscpp</build_depend>
+  <build_depend>std_msgs</build_depend>
+  <build_depend>scout_msgs</build_depend>
+
+  <exec_depend>roscpp</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>scout_msgs</exec_depend>
+</package>
+
