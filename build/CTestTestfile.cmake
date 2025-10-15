@@ -7,3 +7,6 @@
 subdirs("gtest")
 subdirs("show_speed")
 subdirs("show_img")
+subdirs("odom_d")
+subdirs("odom_d2")
+subdirs("show_pcl")

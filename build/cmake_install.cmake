@@ -133,6 +133,9 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   include("/home/agilex/shiyan1/build/gtest/cmake_install.cmake")
   include("/home/agilex/shiyan1/build/show_speed/cmake_install.cmake")
   include("/home/agilex/shiyan1/build/show_img/cmake_install.cmake")
+  include("/home/agilex/shiyan1/build/odom_d/cmake_install.cmake")
+  include("/home/agilex/shiyan1/build/odom_d2/cmake_install.cmake")
+  include("/home/agilex/shiyan1/build/show_pcl/cmake_install.cmake")
 
 endif()
 

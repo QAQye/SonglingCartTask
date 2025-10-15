@@ -7,9 +7,6 @@
 # new environment variables
 
 # modified environment variables
-export CMAKE_PREFIX_PATH="/home/agilex/shiyan1/devel:$CMAKE_PREFIX_PATH"
 export LD_LIBRARY_PATH='/home/agilex/catkin_ws/devel/lib:/opt/ros/melodic/lib:/usr/local/cuda-10.2/lib64'
-export PATH='/opt/ros/melodic/bin:/usr/local/cuda-10.2/bin:/home/agilex/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'
+export PKG_CONFIG_PATH='/home/agilex/catkin_ws/devel/lib/pkgconfig:/opt/ros/melodic/lib/pkgconfig'
 export PWD='/home/agilex/shiyan1/build'
-export ROSLISP_PACKAGE_DIRECTORIES="/home/agilex/shiyan1/devel/share/common-lisp:$ROSLISP_PACKAGE_DIRECTORIES"
-export ROS_PACKAGE_PATH="/home/agilex/shiyan1/src:$ROS_PACKAGE_PATH"

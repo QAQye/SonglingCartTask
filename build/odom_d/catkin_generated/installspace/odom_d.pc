@@ -1,0 +1,8 @@
+prefix=/home/agilex/shiyan1/install
+
+Name: odom_d
+Description: Description of odom_d
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
